@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
 description = "A deterministic webhook delivery failure lab (runtime pending)"
-license = "MIT"
+license = "LicenseRef-AGPL-3.0-No-AI"
 repository = "https://github.com/Densetsu152637/webhook-lab"
 publish = false
 

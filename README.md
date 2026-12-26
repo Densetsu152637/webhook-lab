@@ -54,4 +54,4 @@ See [testing](docs/testing.md), [contributing](CONTRIBUTING.md), and [security](
 
 ## License
 
-[MIT](LICENSE).
+[AGPL + No AI License](LICENSE).
